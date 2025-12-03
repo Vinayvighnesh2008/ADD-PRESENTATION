@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f4f4f4;
+}
+h1 {
+    text-align: center;
+}
+.btn {
+    background: #3498db;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+.timetable {
+    display: grid;
+    grid-template-columns: 120px repeat(5, 1fr);
+    gap: 10px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+.header, .time, .cell {
+    background: #ecf0f1;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.cell {
+    min-height: 50px;
+    background: #fff;
+    font-weight: normal;
+    border: 1px solid #ddd;
+}
+/* Popup form */
+#formBox {
+    display: none;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+.close {
+    float: right;
+    cursor: pointer;
+    font-weight: bold;
+}

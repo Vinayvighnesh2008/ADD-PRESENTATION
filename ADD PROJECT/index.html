@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Timetable</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Simple Weekly Timetable</h1>
+
+    <button class="btn" onclick="openForm()">+ Add Item</button>
+
+    <!-- Form -->
+    <div id="formBox">
+        <span class="close" onclick="closeForm()">X</span>
+        <h3>Add Timetable Item</h3>
+
+        <input type="text" id="sub" placeholder="Subject" required>
+
+        <select id="day">
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+        </select>
+
+        <select id="time">
+            <option>09:00 - 10:00</option>
+            <option>10:00 - 11:00</option>
+            <option>11:00 - 12:00</option>
+            <option>12:00 - 13:00</option>
+            <option>14:00 - 15:00</option>
+        </select>
+
+        <button class="btn" onclick="addItem()">Save</button>
+    </div>
+
+    <!-- Timetable -->
+    <div class="timetable" id="table"></div>
+
+    <!-- Link JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
